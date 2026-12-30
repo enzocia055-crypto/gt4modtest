@@ -1,0 +1,505 @@
+/* ==================================================================
+   6. Responsivo, ajustes de tema claro e movimento reduzido
+   ================================================================== */
+
+@media (min-width: 560px) {
+  .brand-text {
+    display: flex;
+  }
+}
+
+@media (min-width: 640px) {
+  .chips {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .mods-grid,
+  .account-mods-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 1.25rem;
+  }
+
+  .mods-grid {
+    margin-top: 1.2rem;
+  }
+
+  .topbar {
+    padding-top: calc(0.8rem + var(--safe-top));
+    padding-bottom: 0.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mods-grid,
+  .account-mods-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+/* ------------------------------ Heroi em telas menores ------------------------------ */
+
+@media (max-width: 880px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+
+  .hero-stage {
+    min-height: 300px;
+  }
+
+  .hero-showcase {
+    width: min(78%, 320px);
+  }
+
+  .showcase-reflection {
+    height: 68px;
+  }
+
+  .ring-a {
+    top: 62%;
+    width: 330px;
+    height: 330px;
+    margin: -165px 0 0 -165px;
+  }
+
+  .ring-b {
+    top: 62%;
+    width: 225px;
+    height: 225px;
+    margin: -112px 0 0 -112px;
+  }
+
+  .float-chip {
+    font-size: 12px;
+    padding: 0.42rem 0.6rem;
+  }
+
+  .chip-rating {
+    right: 0;
+  }
+
+  .chip-dl {
+    left: 0;
+    bottom: 16%;
+  }
+}
+
+/* ------------------------------ Telas de celular ------------------------------ */
+
+@media (max-width: 600px) {
+  .topbar {
+    padding-top: calc(0.6rem + var(--safe-top));
+    padding-bottom: 0.6rem;
+  }
+
+  .hero {
+    margin-top: 0.75rem;
+    padding: 1.35rem 1.1rem 1.5rem;
+    border-radius: 24px;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    padding: 0.32rem 0.7rem 0.32rem 0.55rem;
+  }
+
+  .hero-title {
+    margin-top: 0.9rem;
+    font-size: clamp(2.5rem, 12.5vw, 3.3rem);
+  }
+
+  .hero-tagline {
+    margin-top: 0.9rem;
+    font-size: 13.5px;
+  }
+
+  .hero-ctas {
+    margin-top: 1.2rem;
+    gap: 0.5rem;
+  }
+
+  .hero-cta {
+    padding: 0.75rem 1.05rem;
+    font-size: 0.86rem;
+  }
+
+  .hero-stats {
+    margin-top: 1.4rem;
+  }
+
+  .hero-stats > div {
+    margin-right: 1rem;
+    padding-right: 1rem;
+  }
+
+  .hero-stats dd {
+    font-size: 1.35rem;
+  }
+
+  .hero-stats dt {
+    font-size: 8.5px;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-stage {
+    min-height: 268px;
+  }
+
+  .hero-showcase {
+    width: min(82%, 278px);
+  }
+
+  .showcase-card {
+    border-radius: 18px;
+  }
+
+  .showcase-reflection {
+    height: 56px;
+    border-radius: 18px;
+  }
+
+  .showcase-tag {
+    top: 0.55rem;
+    left: 0.55rem;
+    font-size: 8.5px;
+    padding: 0.28rem 0.55rem;
+  }
+
+  .ring-a {
+    width: 300px;
+    height: 300px;
+    margin: -150px 0 0 -150px;
+  }
+
+  .ring-b {
+    width: 205px;
+    height: 205px;
+    margin: -102px 0 0 -102px;
+  }
+
+  .store-head {
+    margin-top: 1.6rem;
+  }
+
+  .mods-grid,
+  .account-mods-grid {
+    gap: 0.65rem;
+  }
+
+  .mod-card {
+    border-radius: 18px;
+  }
+
+  .card-body {
+    padding: 0.7rem 0.7rem 0.45rem;
+  }
+
+  .card-title {
+    font-size: 0.95rem;
+  }
+
+  .card-meta {
+    font-size: 11.5px;
+  }
+
+  .card-stats {
+    gap: 0.28rem;
+    font-size: 11px;
+  }
+
+  .card-stats .stars svg {
+    width: 10px;
+    height: 10px;
+  }
+
+  .card-actions {
+    padding: 0 0.7rem 0.75rem;
+  }
+
+  .btn-download {
+    gap: 0.35rem;
+    border-radius: 12px;
+    padding: 0.56rem 0.55rem;
+    font-size: 0.81rem;
+  }
+
+  .btn-download svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .badge-example,
+  .card-cat {
+    top: 0.45rem;
+    padding: 0.22rem 0.45rem;
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+  }
+
+  .badge-example {
+    left: 0.45rem;
+  }
+
+  .card-cat {
+    right: 0.45rem;
+  }
+
+  .view-pad {
+    padding-top: 1.1rem;
+  }
+
+  .view-pad > .form-stack,
+  .edit-wrap > .form-stack {
+    padding: 0.9rem;
+    border-radius: 18px;
+  }
+
+  .grid-2 {
+    gap: 0.6rem;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    padding: 0.64rem 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 12px;
+  }
+
+  .detail-cover {
+    margin-top: 0.8rem;
+    border-radius: 20px;
+  }
+
+  .detail-body {
+    padding-top: 1.15rem;
+  }
+
+  .detail-h1 {
+    font-size: clamp(1.65rem, 7.4vw, 2.1rem);
+  }
+
+  .stats-row {
+    gap: 0.5rem;
+  }
+
+  .stat {
+    border-radius: 15px;
+    padding: 0.7rem 0.75rem;
+  }
+
+  .stat-value {
+    font-size: 1.06rem;
+  }
+
+  .stat-label {
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+  }
+
+  .big-download {
+    border-radius: 16px;
+    padding: 0.9rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .section-title {
+    margin-top: 1.7rem;
+    font-size: 0.95rem;
+  }
+
+  .star-btn {
+    width: 2.7rem;
+    height: 2.7rem;
+    border-radius: 14px;
+  }
+
+  .back-btn,
+  .action-icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .model-drop {
+    min-height: 170px;
+    padding: 1rem 0.9rem 1.1rem;
+    border-radius: 18px;
+  }
+
+  .drop-visual {
+    width: 104px;
+    height: 90px;
+  }
+
+  .dl-grid {
+    gap: 0.5rem;
+  }
+
+  .dl-grid > div {
+    padding: 0.58rem 0.65rem;
+  }
+
+  .dl-grid dd {
+    font-size: 0.94rem;
+  }
+
+  .center-card {
+    padding: 1.8rem 1.1rem 1.65rem;
+    border-radius: 22px;
+  }
+
+  .only-model {
+    padding: 0.85rem;
+  }
+
+  .account-head {
+    gap: 0.85rem;
+    padding: 1.15rem 1rem;
+    border-radius: 22px;
+  }
+
+  .account-avatar {
+    height: 4.4rem;
+    width: 4.4rem;
+  }
+
+  .account-avatar.letter {
+    font-size: 1.65rem;
+  }
+
+  .account-view > section {
+    padding: 0.95rem;
+    border-radius: 20px;
+  }
+
+  .account-view > .row-between {
+    padding: 0.75rem 0.9rem;
+  }
+
+  .rating-row {
+    gap: 0.3rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+  }
+
+  .brand-mark svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .search-pill {
+    height: 40px;
+    padding-left: 0.65rem;
+  }
+
+  .lang-toggle button {
+    padding: 0.3rem 0.45rem;
+    font-size: 10.5px;
+  }
+
+  .avatar-btn {
+    height: 38px;
+    width: 38px;
+  }
+
+  .topbar-row {
+    gap: 0.4rem;
+  }
+
+  .hero-stats > div {
+    margin-right: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .hero-stats dd {
+    font-size: 1.2rem;
+  }
+
+  .hero-stats dt {
+    letter-spacing: 0.06em;
+  }
+
+  .chip {
+    padding: 0.38rem 0.72rem;
+    font-size: 12px;
+  }
+}
+
+/* ------------------------------ Ajustes de tema claro ------------------------------ */
+
+@media (prefers-color-scheme: light) {
+  .topbar {
+    box-shadow: 0 18px 40px -32px rgba(18, 36, 68, 0.35);
+  }
+
+  .hero {
+    box-shadow: 0 40px 80px -44px rgba(18, 36, 68, 0.55), 0 14px 30px -16px rgba(18, 36, 68, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  .detail-cover {
+    box-shadow: 0 30px 60px -30px rgba(18, 36, 68, 0.5), 0 0 0 1px rgba(13, 24, 44, 0.06),
+      0 0 50px -22px rgba(120, 200, 0, 0.35);
+  }
+
+  .model-drop:hover {
+    box-shadow: 0 24px 48px -26px rgba(18, 36, 68, 0.35), 0 0 0 1px var(--lime-soft),
+      0 0 50px -22px rgba(120, 200, 0, 0.4);
+  }
+
+  .cover-wrap::after {
+    background: linear-gradient(to top, rgba(8, 12, 18, 0.5), transparent);
+  }
+}
+
+/* ------------------------------ Movimento reduzido ------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .icon-btn.spin svg {
+    animation: none;
+  }
+
+  .cursor-glow {
+    display: none;
+  }
+
+  .mod-card,
+  .showcase-tilt {
+    transform: none;
+  }
+}

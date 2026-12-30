@@ -1,0 +1,17 @@
+/* ==================================================================
+   GT4 Mods Store — visual "Garagem / Showroom 3D"
+   Modulos:
+     1. css/base.css       tokens, temas, reset e fundo animado
+     2. css/shell.css      topbar, botoes, navegacao e heroi 3D
+     3. css/store.css      loja, cartoes com tilt 3D, detalhe e edicao
+     4. css/forms.css      formularios, capas e Preparar 3D
+     5. css/account.css    conta e perfil
+     6. css/responsive.css responsivo, tema claro e movimento reduzido
+   ================================================================== */
+
+@import url('./css/base.css');
+@import url('./css/shell.css');
+@import url('./css/store.css');
+@import url('./css/forms.css');
+@import url('./css/account.css');
+@import url('./css/responsive.css');

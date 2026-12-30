@@ -1,0 +1,13 @@
+{
+  "name": "gt4-mods-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GT4 Mods Store - loja e ferramentas para criar mods do GT4 Revisited (Preparar 3D, Publicar, Conta e Loja)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
